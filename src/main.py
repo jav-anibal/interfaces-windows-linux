@@ -1,6 +1,7 @@
 import sys
 from PyQt6.QtWidgets import QApplication
-from dashboard import DashboardWindow
+from src.dashboard import DashboardWindow
+
 
 
 def main():

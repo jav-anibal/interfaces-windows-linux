@@ -7,16 +7,16 @@ from PyQt6.QtCore import Qt
 import qtawesome as qta
 
 class DashboardWindow(QWidget):
-    def __init__(self)
-    super().__init__()
+    def __init__(self):
+        super().__init__()
 
-    self.setWindowTitle("My Dashboard - UI-PytQt6")
-    self.resize(1110, 650)
+        self.setWindowTitle("My Dashboard - UI-PytQt6")
+        self.resize(1110, 650)
 
-    icon = qta.icon("fa5s.chart-bar")
-    self.setWindowIcon(icon)
+        icon = qta.icon("fa5s.chart-bar")
+        self.setWindowIcon(icon)
 
-    self.build_ui()
+        self.build_ui()
 
     def build_ui(self):
         #LAYOUT PRINCIPAL
@@ -68,6 +68,7 @@ class DashboardWindow(QWidget):
         # -------------------------
         main_layout.addLayout(sidebar, 1)      # Sidebar ocupa 1 parte
         main_layout.addLayout(content_container, 4)  # Contenido ocupa 4 partes
+        self.setLayout(main_layout)
 
 
 
