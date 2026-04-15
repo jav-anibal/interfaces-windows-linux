@@ -1,7 +1,6 @@
 import sys
 from PyQt6.QtWidgets import QApplication
-from src.dashboard import DashboardWindow
-
+from .dashboard import DashboardWindow
 
 
 def main():
@@ -11,6 +10,7 @@ def main():
     window.show()
 
     sys.exit(app.exec())
+
 
 if __name__ == "__main__":
     main()
